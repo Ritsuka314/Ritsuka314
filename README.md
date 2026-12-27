@@ -47,8 +47,6 @@ Here are some ideas to get you started:
 
 ### ![](icons/rocket.svg) IDEs / Editors
 
-![IntelliJ IDEA](badges/intellij-idea.svg "IntelliJ IDEA")
-![PyCharm](badges/pycharm.svg "PyCharm")
 ![Visual Studio Code](badges/vscode.svg "Visual Studio Code")
 
 ### ![](icons/desktop.svg) Operating Systems
