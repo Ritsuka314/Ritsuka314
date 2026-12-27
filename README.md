@@ -36,14 +36,13 @@ Here are some ideas to get you started:
 
 <br />
 
+![Isabelle/HOL](badges/isabelle.svg "Isabelle/HOL")
+![LaTeX](badges/latex.svg "LaTeX")
 ![Java](badges/java.svg "Java")
 ![Scala](badges/scala.svg "Scala")
 ![Python](badges/python.svg "Python")
 ![JavaScript](badges/javascript.svg "JavaScript")
 ![TypeScript](badges/typescript.svg "TypeScript")
-
-![Isabelle/HOL](badges/isabelle.svg "Isabelle/HOL")
-![LaTeX](badges/latex.svg "LaTeX")
 
 ### ![](icons/rocket.svg) IDEs / Editors
 
