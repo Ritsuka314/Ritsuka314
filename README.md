@@ -53,5 +53,5 @@ Here are some ideas to get you started:
 
 ### ![](icons/desktop.svg) Operating Systems
 
-![Windows 10](badges/windows-10.svg "Windows 10")
+![Windows 11](badges/windows-11.svg "Windows 11")
 ![NixOS](badges/nixos.svg "NixOS")
