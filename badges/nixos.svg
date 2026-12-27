@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="28" viewBox="0 0 87 28" role="img" aria-label="NixOS">
+  <title>NixOS</title>
+  <rect width="87" height="28" fill="#eee"/>
+  <svg x="7" y="5" width="18" height="18" viewBox="0 0 550.416 484.317">
+    <defs>
+      <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="200.597" y1="351.411" x2="290.087" y2="506.188" gradientTransform="translate(70.65 -1055.151)">
+        <stop stop-color="#699ad7"/>
+        <stop offset=".243" stop-color="#7eb1dd"/>
+        <stop offset="1" stop-color="#7ebae4"/>
+      </linearGradient>
+      <linearGradient id="dark" gradientUnits="userSpaceOnUse" x1="-584.199" y1="782.336" x2="-496.297" y2="937.714" gradientTransform="translate(864.696 -1491.34)">
+        <stop stop-color="#415e9a"/>
+        <stop offset=".232" stop-color="#4a6baf"/>
+        <stop offset="1" stop-color="#5277c3"/>
+      </linearGradient>
+      <path id="arm" d="m309.549-710.388 122.197 211.675-56.157.527-32.624-56.87-32.856 56.566-27.903-.011-14.29-24.69 46.81-80.49-33.23-57.826z"/>
+    </defs>
+    <g transform="translate(-132.651 958.04)">
+      <g fill="url(#light)">
+        <use href="#arm" transform="rotate(60 407.112 -715.787)"/>
+        <use href="#arm" transform="rotate(-60 407.312 -715.7)"/>
+        <use href="#arm" transform="rotate(180 407.419 -715.756)"/>
+      </g>
+      <g fill="url(#dark)">
+        <use href="#arm"/>
+        <use href="#arm" transform="rotate(120 407.34 -716.084)"/>
+        <use href="#arm" transform="rotate(-120 407.288 -715.87)"/>
+      </g>
+    </g>
+  </svg>
+  <text x="53.5" y="17.5" text-anchor="middle" textLength="43" fill="#333"
+        font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-weight="bold" font-size="10">NIXOS</text>
+</svg>
