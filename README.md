@@ -37,7 +37,7 @@ Here are some ideas to get you started:
 <br />
 
 ![Isabelle/HOL](badges/isabelle.svg "Isabelle/HOL")
-![LaTeX](badges/latex.svg "LaTeX")
+![LaTeX](badges/latex.svg "LaTeX")<br />
 ![Java](badges/java.svg "Java")
 ![Scala](badges/scala.svg "Scala")
 ![Python](badges/python.svg "Python")
